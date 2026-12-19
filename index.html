@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todoアプリ - 仕上げ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todoアプリ</h1>
+
+        <!-- エラーメッセージ表示エリア -->
+        <div id="error" class="error-message"></div>
+
+        <div class="input-area">
+            <input type="text" id="todoInput" placeholder="Todoを入力してください（100文字以内）" maxlength="100">
+            <button id="addBtn">追加</button>
+        </div>
+
+
+        <div class="filters">
+            <button id="filterAll" class="active">全て</button>
+            <button id="filterActive">未完了</button>
+            <button id="filterCompleted">完了済み</button>
+        </div>
+
+        <ul id="todoList"></ul>
+
+        <div class="footer">
+            <p id="remaining">残り: 0件</p>
+            <button id="clearCompletedBtn">完了済みを削除</button>
+        </div>
+
+    </div>
+    <script type="module" src="./app.ts"></script>
+</body>
+</html>
